@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Profile>Reach</Profile>
+  <Platform>DesktopGL</Platform>
+  <Config />
+  <SourceFiles>
+    <File>C:/Users/malat/Desktop/Impossible Game/Content/acid.png</File>
+    <File>C:/Users/malat/Desktop/Impossible Game/Content/background.png</File>
+    <File>C:/Users/malat/Desktop/Impossible Game/Content/basamakortasag.png</File>
+    <File>C:/Users/malat/Desktop/Impossible Game/Content/basamakortasol.png</File>
+    <File>C:/Users/malat/Desktop/Impossible Game/Content/basamaksagust.png</File>
+    <File>C:/Users/malat/Desktop/Impossible Game/Content/basamaksolust.png</File>
+    <File>C:/Users/malat/Desktop/Impossible Game/Content/endgame.png</File>
+    <File>C:/Users/malat/Desktop/Impossible Game/Content/File.spritefont</File>
+    <File>C:/Users/malat/Desktop/Impossible Game/Content/fire.png</File>
+    <File>C:/Users/malat/Desktop/Impossible Game/Content/fireball.png</File>
+    <File>C:/Users/malat/Desktop/Impossible Game/Content/kapi.png</File>
+    <File>C:/Users/malat/Desktop/Impossible Game/Content/ok.png</File>
+    <File>C:/Users/malat/Desktop/Impossible Game/Content/platform.png</File>
+    <File>C:/Users/malat/Desktop/Impossible Game/Content/player.png</File>
+    <File>C:/Users/malat/Desktop/Impossible Game/Content/rock.png</File>
+    <File>C:/Users/malat/Desktop/Impossible Game/Content/tabela.png</File>
+  </SourceFiles>
+  <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>

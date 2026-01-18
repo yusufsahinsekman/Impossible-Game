@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Profile>Reach</Profile>
+  <Platform>DesktopGL</Platform>
+  <Config />
+  <SourceFiles>
+    <File>c:/Users/malat/Desktop/Monogame_10.01.2026/monogamefinal/monogamefinal/Content/acid.png</File>
+    <File>c:/Users/malat/Desktop/Monogame_10.01.2026/monogamefinal/monogamefinal/Content/background.png</File>
+    <File>c:/Users/malat/Desktop/Monogame_10.01.2026/monogamefinal/monogamefinal/Content/basamakortasag.png</File>
+    <File>c:/Users/malat/Desktop/Monogame_10.01.2026/monogamefinal/monogamefinal/Content/basamakortasol.png</File>
+    <File>c:/Users/malat/Desktop/Monogame_10.01.2026/monogamefinal/monogamefinal/Content/basamaksagust.png</File>
+    <File>c:/Users/malat/Desktop/Monogame_10.01.2026/monogamefinal/monogamefinal/Content/basamaksolust.png</File>
+    <File>c:/Users/malat/Desktop/Monogame_10.01.2026/monogamefinal/monogamefinal/Content/endgame.png</File>
+    <File>c:/Users/malat/Desktop/Monogame_10.01.2026/monogamefinal/monogamefinal/Content/File.spritefont</File>
+    <File>c:/Users/malat/Desktop/Monogame_10.01.2026/monogamefinal/monogamefinal/Content/fire.png</File>
+    <File>c:/Users/malat/Desktop/Monogame_10.01.2026/monogamefinal/monogamefinal/Content/fireball.png</File>
+    <File>c:/Users/malat/Desktop/Monogame_10.01.2026/monogamefinal/monogamefinal/Content/kapi.png</File>
+    <File>c:/Users/malat/Desktop/Monogame_10.01.2026/monogamefinal/monogamefinal/Content/ok.png</File>
+    <File>c:/Users/malat/Desktop/Monogame_10.01.2026/monogamefinal/monogamefinal/Content/platform.png</File>
+    <File>c:/Users/malat/Desktop/Monogame_10.01.2026/monogamefinal/monogamefinal/Content/player.png</File>
+    <File>c:/Users/malat/Desktop/Monogame_10.01.2026/monogamefinal/monogamefinal/Content/rock.png</File>
+    <File>c:/Users/malat/Desktop/Monogame_10.01.2026/monogamefinal/monogamefinal/Content/tabela.png</File>
+  </SourceFiles>
+  <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>

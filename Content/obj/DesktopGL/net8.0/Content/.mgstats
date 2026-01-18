@@ -1,0 +1,17 @@
+Source File,Dest File,Processor Type,Content Type,Source File Size,Dest File Size,Build Seconds
+"C:/Users/malat/Desktop/Impossible Game/Content/acid.png","C:/Users/malat/Desktop/Impossible Game/Content/bin/DesktopGL/Content/acid.xnb","TextureProcessor","Texture2DContent",32062,163301,0,086604
+"C:/Users/malat/Desktop/Impossible Game/Content/background.png","C:/Users/malat/Desktop/Impossible Game/Content/bin/DesktopGL/Content/background.xnb","TextureProcessor","Texture2DContent",837334,3717461,0,0664495
+"C:/Users/malat/Desktop/Impossible Game/Content/basamakortasag.png","C:/Users/malat/Desktop/Impossible Game/Content/bin/DesktopGL/Content/basamakortasag.xnb","TextureProcessor","Texture2DContent",11775,30825,0,0048297
+"C:/Users/malat/Desktop/Impossible Game/Content/basamakortasol.png","C:/Users/malat/Desktop/Impossible Game/Content/bin/DesktopGL/Content/basamakortasol.xnb","TextureProcessor","Texture2DContent",10715,31405,0,0019626
+"C:/Users/malat/Desktop/Impossible Game/Content/basamaksagust.png","C:/Users/malat/Desktop/Impossible Game/Content/bin/DesktopGL/Content/basamaksagust.xnb","TextureProcessor","Texture2DContent",20645,69097,0,0033854
+"C:/Users/malat/Desktop/Impossible Game/Content/basamaksolust.png","C:/Users/malat/Desktop/Impossible Game/Content/bin/DesktopGL/Content/basamaksolust.xnb","TextureProcessor","Texture2DContent",45756,164821,0,0043425
+"C:/Users/malat/Desktop/Impossible Game/Content/endgame.png","C:/Users/malat/Desktop/Impossible Game/Content/bin/DesktopGL/Content/endgame.xnb","TextureProcessor","Texture2DContent",152149,2400085,0,0319768
+"C:/Users/malat/Desktop/Impossible Game/Content/File.spritefont","C:/Users/malat/Desktop/Impossible Game/Content/bin/DesktopGL/Content/File.xnb","FontDescriptionProcessor","SpriteFontContent",2068,21529,0,0602876
+"C:/Users/malat/Desktop/Impossible Game/Content/fire.png","C:/Users/malat/Desktop/Impossible Game/Content/bin/DesktopGL/Content/fire.xnb","TextureProcessor","Texture2DContent",45402,165385,0,0040669
+"C:/Users/malat/Desktop/Impossible Game/Content/fireball.png","C:/Users/malat/Desktop/Impossible Game/Content/bin/DesktopGL/Content/fireball.xnb","TextureProcessor","Texture2DContent",33066,127525,0,0055125
+"C:/Users/malat/Desktop/Impossible Game/Content/kapi.png","C:/Users/malat/Desktop/Impossible Game/Content/bin/DesktopGL/Content/kapi.xnb","TextureProcessor","Texture2DContent",43226,11796565,0,1661673
+"C:/Users/malat/Desktop/Impossible Game/Content/ok.png","C:/Users/malat/Desktop/Impossible Game/Content/bin/DesktopGL/Content/ok.xnb","TextureProcessor","Texture2DContent",1132,61685,0,0026945
+"C:/Users/malat/Desktop/Impossible Game/Content/platform.png","C:/Users/malat/Desktop/Impossible Game/Content/bin/DesktopGL/Content/platform.xnb","TextureProcessor","Texture2DContent",53102,202645,0,0064067
+"C:/Users/malat/Desktop/Impossible Game/Content/player.png","C:/Users/malat/Desktop/Impossible Game/Content/bin/DesktopGL/Content/player.xnb","TextureProcessor","Texture2DContent",6652,4194389,0,0764326
+"C:/Users/malat/Desktop/Impossible Game/Content/rock.png","C:/Users/malat/Desktop/Impossible Game/Content/bin/DesktopGL/Content/rock.xnb","TextureProcessor","Texture2DContent",23013,262229,0,0223483
+"C:/Users/malat/Desktop/Impossible Game/Content/tabela.png","C:/Users/malat/Desktop/Impossible Game/Content/bin/DesktopGL/Content/tabela.xnb","TextureProcessor","Texture2DContent",5074,10081,0,0030527
